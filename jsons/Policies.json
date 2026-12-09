@@ -2,7 +2,6 @@
     {
         "name": "Patronage",
         "era": "Ancient era",
-        "uniques": ["Free Social Policy"],
         "policies": [
             {
                 "name": "Civil Society",
@@ -59,9 +58,6 @@
     {
 		"name": "Venture",
 		"era": "Ancient era",
-		"uniques": [
-			"Free Social Policy"
-		],
 		"policies": [
 			{
 				"name": "Courage",
